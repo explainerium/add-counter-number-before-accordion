@@ -1,0 +1,33 @@
+
+/* Numbered Elementor Nested Accordion */
+#steps-acc .e-n-accordion {
+  counter-reset: step;
+}
+
+#steps-acc details.e-n-accordion-item {
+  counter-increment: step;
+}
+
+/* This is the header area that contains the title */
+#steps-acc .e-n-accordion-item-title-header {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* The circle number */
+#steps-acc .e-n-accordion-item-title-header::before {
+  content: counter(step);
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #1f3f7a;  /* change color */
+  color: #ffffff;
+
+  font-weight: 600;
+  flex: 0 0 36px;
+}
